@@ -5,3 +5,4 @@ variable "add_space"{
     type = list(string)
 }
 variable "subnet_add_prefixes" {}
+variable "subnet_name"{}
